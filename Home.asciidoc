@@ -1,0 +1,20 @@
+// Home.asciidoc
+// -------------
+//
+// SPDX-License-Identifier: CC0-1.0
+//
+// Written in 2025 by Lawrence Velázquez <vq@larryv.me>.
+//
+// This work is marked with CC0 1.0 Universal. To view a copy of this
+// license, visit https://creativecommons.org/publicdomain/zero/1.0/
+
+
+:figure-caption!:
+:img-filename: Abandoned_building,_Kolmannskuppe,_Namibia.jpg
+:img-url: https://commons.wikimedia.org/wiki/File:{img-filename}
+
+Welcome to the wiki for my Vim configuration!
+
+.https://www.flickr.com/people/jameskerwin/[James Kerwin Photographic, title=About James Kerwin - Flickr], https://creativecommons.org/licenses/by/2.0[CC BY 2.0, title=Attribution 2.0 Generic - Creative Commons], via {img-url}[Wikimedia Commons, title="File:Abandoned building, Kolmannskuppe, Namibia.jpg - Wikimedia Commons"]
+[link="{img-url}"]
+image::2048px-{img-filename}["Interior of an abandoned building in Kolmannskuppe, Namibia.  The visible rooms are buried in at least a meter of sand, with even higher drifts."]

@@ -1,0 +1,17 @@
+// _Footer.asciidoc
+// ----------------
+//
+// SPDX-License-Identifier: CC0-1.0
+//
+// Written in 2025 by Lawrence Velázquez <vq@larryv.me>.
+//
+// This work is marked with CC0 1.0 Universal. To view a copy of this
+// license, visit https://creativecommons.org/publicdomain/zero/1.0/
+
+
+:imagesdir: https://mirrors.creativecommons.org/presskit/icons
+
+This wiki is marked with
+https://creativecommons.org/publicdomain/zero/1.0/?ref=chooser-v1[CC0 1.0 Universal].
+image:cc.svg?ref=chooser-v1["The letters \"CC\" inside a circle.", 12]
+image:zero.svg?ref=chooser-v1["The digit \"0\" inside a circle.", 12]
